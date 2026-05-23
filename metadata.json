@@ -1,0 +1,6 @@
+{
+  "name": "SMS App",
+  "description": "An SMS messaging application that requests default SMS permissions and displays all SMS organized by chats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
